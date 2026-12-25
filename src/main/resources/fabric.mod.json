@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "rainbowesp",
+  "version": "1.0.0",
+  "name": "Rainbow ESP",
+  "description": "See mobs through walls in your own single-player world.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.rainbowesp.RainbowEsp"] },
+  "mixins": ["rainbowesp.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
